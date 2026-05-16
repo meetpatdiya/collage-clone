@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# College Website
 
-## Getting Started
+A modern and responsive college website built using **Next.js** and **Tailwind CSS**.  
+This project includes a clean landing page UI with sections like Hero, About, Programs, Testimonials, CTA, and more.
 
-First, run the development server:
+---
+
+## 🚀 Features
+
+- Responsive Design
+- Modern UI/UX
+- Hero Section
+- About Us Section
+- Programs/Courses Section
+- Testimonials Section
+- CTA Section
+- Navbar with Navigation Links
+- Smooth Hover Animations & Transitions
+- Mobile Friendly Layout
+- YouTube Video Embed Support
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js
+- React.js
+- Tailwind CSS
+- JavaScript
+
+---
+
+## 📂 Folder Structure
+
+```bash
+project/
+│
+├── app/
+│   ├── components/
+│   ├── page.js
+│   └── globals.css
+│
+├── public/
+│
+├── package.json
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone <your-repository-link>
+```
+
+Go to the project folder:
+
+```bash
+cd project-name
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🎨 Styling
 
-To learn more about Next.js, take a look at the following resources:
+This project uses **Tailwind CSS** for styling.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Main styling features:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Utility-first CSS
+- Responsive breakpoints
+- Hover animations
+- Shadows & gradients
+- Flexbox & Grid layouts
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📱 Responsive Design
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The website is fully responsive and optimized for:
+
+- Mobile Devices
+- Tablets
+- Laptops
+- Desktop Screens
+
+---
+
+## 📸 Screens Included
+
+- Hero Section
+- About Section
+- Programs Section
+- Testimonials
+- CTA Banner
+- Footer
+
+---
+
+## 👨‍💻 Author
+
+Developed by Meet Patadiya

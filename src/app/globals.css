@@ -4,7 +4,9 @@
   --background: #ffffff;
   --foreground: #171717;
 }
-
+html{
+  scroll-behavior:smooth;
+}
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -12,13 +14,81 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.li-cl{
+  @apply   hover:text-blue-600 transition-colors duration-300
+}
+.ab-crd{
+  @apply flex flex-col items-center justify-center
+  rounded-3xl w-full md:w-1/4
+  py-10 px-6
+  bg-blue-500 text-white
+  shadow-xl transition-all duration-500
+  hover:-translate-y-3 hover:scale-105
+  hover:shadow-2xl;
+}
+
+.ab-crd h3{
+  @apply text-xl font-bold mt-4;
+}
+
+.ab-crd p{
+  @apply text-3xl font-extrabold mt-2;
+}
+
+.ab-icn{
+  @apply h-14 w-14 transition-all duration-500;
+  animation: iconFloat 3s infinite ease-in-out;
+}
+
+@keyframes iconFloat{
+  0%{
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  25%{
+    transform: translateY(-7px) rotate(7deg);
+  }
+
+  50%{
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  75%{
+    transform: translateY(-7px) rotate(-7deg);
+  }
+
+  100%{
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+@keyframes fadeIn {
+  from{
+    opacity:0;
+    transform: translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform: translateY(0);
+  }
+}
+@keyframes imgfade {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
   }
 }
 
+.animate-fade {
+  animation: imgfade 1s ease-in-out;
+}
+.animate-fadeIn{
+  animation: fadeIn 0.5s ease-in-out;
+}
 body {
   background: var(--background);
   color: var(--foreground);
