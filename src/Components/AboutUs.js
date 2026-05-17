@@ -2,8 +2,8 @@ import React from 'react'
 import {GraduationCap,UserRound,BadgeCheck,BookOpen  } from "lucide-react"
 const AboutUs = () => {
   return (
-   <div id='about' className='py-16'>
-  <h2 className='text-3xl sm:text-5xl text-center font-bold'>
+   <div id='about' className='py-12'>
+  <h2 className='text-3xl sm:text-4xl text-center font-bold'>
     Why Choose Us?
   </h2>
 
@@ -11,7 +11,7 @@ const AboutUs = () => {
     Empowering students with quality education and successful careers
   </p>
 
-  <div className='flex flex-col gap-6 mt-12 mx-5 sm:mx-20 md:flex-row'>
+  <div className='flex flex-col gap-6 mt-8 mx-5 sm:mx-20 md:flex-row'>
 
     <div className='ab-crd'>
       <GraduationCap className='ab-icn'/>

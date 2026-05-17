@@ -54,8 +54,8 @@ const decreaseIndex = ()=>{
     }
 }
   return (
-  <div className='mx-5 md:mx-20  transition-all duration-500 ease-in-out' id='testimonials'>
-    <h2 className='text-3xl md:text-5xl text-center my-6 font-semibold tracking-wide transition-all duration-500 hover:tracking-wider'>
+  <div className='mx-5 md:mx-20 transition-all duration-500 ease-in-out' id='testimonials'>
+    <h2 className='text-3xl md:text-4xl text-center my-6 font-semibold tracking-wide transition-all duration-500 hover:tracking-wider'>
       JG Testimonials
     </h2>
 

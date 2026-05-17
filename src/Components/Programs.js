@@ -104,7 +104,7 @@ const Programs = () => {
   ];
   return (
     <div id="programs" className="py-16">
-      <h1 className="text-4xl md:text-5xl font-bold text-center">
+      <h1 className="text-4xl font-bold text-center">
         OUR PROGRAMS
       </h1>
 
@@ -184,7 +184,7 @@ const Programs = () => {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-3xl border border-gray-50 p-8 bg-linear-to-br hover:border-amber-400 hover:shadow-amber-400 hover:shadow-2xl transition-all duration-500"
+                className="group relative overflow-hidden rounded-3xl shadow-md border border-gray-200 p-8 bg-linear-to-br hover:border-amber-400 hover:shadow-amber-400 hover:shadow-2xl transition-all duration-500"
               >
                 <div className="w-16 h-16 rounded-2xl bg-emerald-100 flex items-center justify-center text-4xl mb-6">
                   <Icon />

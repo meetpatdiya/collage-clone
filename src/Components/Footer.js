@@ -2,7 +2,7 @@ import React from "react";
 import { MapPin, Mail, Phone } from "lucide-react";
 const Footer = () => {
   return (
-   <footer id="contact" className="bg-linear-to-r from-gray-100 via-white to-gray-100 text-gray-800 px-6 md:px-16 lg:px-24 py-12 mt-10 shadow-inner">
+   <footer id="contact" className="bg-linear-to-r from-gray-100 via-white to-gray-100 text-gray-800 px-6 md:px-16 lg:px-24 py-12 shadow-inner">
   
   <h2 className="text-3xl md:text-4xl font-bold mb-10 border-b border-gray-300 pb-4">
     Contact Information

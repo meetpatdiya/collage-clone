@@ -62,7 +62,7 @@ const Faculty = () => {
       className="pb-20 bg-linear-to-b from-white to-slate-100 overflow-hidden"
     >
       <div className="text-center mb-16 px-5">
-        <h3 className="text-4xl md:text-5xl font-bold text-slate-900">
+        <h3 className="text-4xl font-bold text-slate-900">
           Meet Our Faculty
         </h3>
 
@@ -89,7 +89,7 @@ const Faculty = () => {
                 </div>
               </div>
 
-              <div className="flex justify-center -mt-3">
+              <div className="flex justify-center mt-3">
                 <img
                   src={item.image}
                   alt={item.name}
