@@ -40,6 +40,15 @@ html{
   animation: iconFloat 3s infinite ease-in-out;
 }
 
+@keyframes float {
+  0%,100%{
+    transform: translateY(2px);
+  }
+  50%{
+    transform: translateY(-12px);
+  }
+}
+
 @keyframes iconFloat{
   0%{
     transform: translateY(0px) rotate(0deg);

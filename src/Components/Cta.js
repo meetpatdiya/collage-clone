@@ -2,16 +2,17 @@ import React from "react";
 
 const Cta = () => {
   return (
+    <>
+   
     <div className="flex flex-col sm:flex-row">
       <div className="sm:mx-20 w-full">
         <iframe
           className="w-full h-55 sm:h-90 rounded-2xl"
           src="https://www.youtube.com/embed/QuRupPh1kAU?si=xDTA5Xc91EsFI52Z&amp;start=1"
           title="YouTube video player"
-          frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
         ></iframe>
       </div>
       <div className="sm:mr-20 w-full">
@@ -34,6 +35,34 @@ const Cta = () => {
           education and in sportsmanship.   </p>
       </div>
     </div>
+   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 px-4 sm:px-8 lg:px-16">
+  
+  <div className="overflow-hidden rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:rotate-2">
+    <img
+      src="/edu5.jpg"
+      alt=""
+      className="w-full h-64 object-cover hover:scale-110 transition-transform duration-500"
+    />
+  </div>
+
+  <div className="overflow-hidden rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:rotate-2">
+    <img
+      src="/edu7.jpg"
+      alt=""
+      className="w-full h-64 object-cover hover:scale-110 transition-transform duration-500"
+    />
+  </div>
+
+  <div className="overflow-hidden rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:rotate-2s">
+    <img
+      src="/edu8.jpg"
+      alt=""
+      className="w-full h-64 object-cover hover:scale-110 transition-transform duration-500"
+    />
+  </div>
+
+</div>
+     </>
   );
 };
 

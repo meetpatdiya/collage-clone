@@ -41,5 +41,4 @@ const AboutUs = () => {
 </div>
   )
 }
-GraduationCap
 export default AboutUs

@@ -9,7 +9,7 @@ const Footer = () => {
   </h2>
   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-10">
 
-    <div className="flex items-start gap-4 p-5 rounded-2xl bg-white hover:bg-gray-50 transition-all duration-300 hover:scale-105 shadow-lg border border-gray-200">
+    <div className="flex animate-[float_4s_ease-in-out_infinite] items-start gap-4 p-5 rounded-2xl bg-white hover:bg-gray-50 transition-all duration-300 shadow-lg border hover:border-gray-500 border-gray-200">
       
       <div className="bg-blue-100 p-3 rounded-full">
         <MapPin className="w-6 h-6 text-blue-600" />
@@ -20,7 +20,7 @@ const Footer = () => {
       </p>
     </div>
 
-    <div className="flex items-start gap-4 p-5 rounded-2xl bg-white hover:bg-gray-50 transition-all duration-300 hover:scale-105 shadow-lg border border-gray-200">
+    <div className="flex animate-[float_4s_ease-in-out_infinite] items-start gap-4 p-5 rounded-2xl bg-white hover:bg-gray-50 transition-all duration-300 hover:border-gray-500 shadow-lg border border-gray-200">
 
       <div className="bg-red-100 p-3 rounded-full">
         <Mail className="w-6 h-6 text-red-600" />
@@ -35,7 +35,7 @@ const Footer = () => {
       </p>
     </div>
 
-    <div className="flex items-start gap-4 p-5 rounded-2xl bg-white hover:bg-gray-50 transition-all duration-300 hover:scale-105 shadow-lg border border-gray-200">
+    <div className="flex animate-[float_4s_ease-in-out_infinite] items-start gap-4 p-5 rounded-2xl bg-white hover:bg-gray-50 transition-all duration-300 hover:border-gray-500  shadow-lg border border-gray-200">
 
       <div className="bg-green-100 p-3 rounded-full">
         <Phone className="w-6 h-6 text-green-600" />

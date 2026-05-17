@@ -5,9 +5,9 @@ const HeroSection = () => {
   const imgdata = [
     "/edu1.jpg",
     "/edu2.jpg",
-    "/edu3.jpg",
+    "/edu3.webp",
     "/edu4.jpg",
-    "/edu5.jpg",
+    "/edu6.jpg",
   ];
   useEffect(() => {
     setTimeout(() => {
@@ -20,7 +20,7 @@ const HeroSection = () => {
   }, [index]);
 
   return (
-    <div className="max-w-7xl mx-auto py-10 px-5">
+    <div id="home" className="max-w-7xl mx-auto py-10 px-5">
   
   <h1 className="font-bold text-4xl text-center mb-10">
     Empowering Students for a Better Tomorrow
@@ -61,7 +61,7 @@ const HeroSection = () => {
     src={imgdata[index]}
     key={index}
     alt="Images of Jg university campus"
-  className="w-full h-full object-cover rounded-xl animate-fade"  />
+  className="w-full h-full object-cover rounded-xl animate-fade" unoptimized="true"  />
 </div>
 
   </div>

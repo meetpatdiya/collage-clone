@@ -124,7 +124,7 @@ const Programs = () => {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden bg-white rounded-3xl p-6 shadow-md border border-gray-200 hover:border-cyan-400 hover:shadow-cyan-100 hover:shadow-2xl transition-all duration-500"
+                className="group relative overflow-hidden bg-white rounded-3xl p-6 shadow-md border border-gray-200 hover:border-cyan-400 hover:shadow-cyan-400 hover:shadow-2xl transition-all duration-500"
               >
                 <div className="w-14 h-14 rounded-2xl bg-blue-100 flex items-center justify-center text-3xl mb-5">
                   <Icon />
@@ -184,7 +184,7 @@ const Programs = () => {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-3xl border border-gray-50 p-8 bg-linear-to-br hover:border-emerald-400 hover:shadow-emerald-400/30 hover:shadow-2xl transition-all duration-500"
+                className="group relative overflow-hidden rounded-3xl border border-gray-50 p-8 bg-linear-to-br hover:border-amber-400 hover:shadow-amber-400 hover:shadow-2xl transition-all duration-500"
               >
                 <div className="w-16 h-16 rounded-2xl bg-emerald-100 flex items-center justify-center text-4xl mb-6">
                   <Icon />

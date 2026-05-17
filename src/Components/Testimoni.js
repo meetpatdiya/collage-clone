@@ -61,7 +61,7 @@ const decreaseIndex = ()=>{
 
     <div className='bg-white rounded-3xl shadow-lg p-5 md:p-10 hover:shadow-2xl transition-all duration-500 ease-in-out'>
       
-      <p className='text-sm md:text-xl leading-7 md:leading-9 min-h-62.5 md:min-h-45 transition-all duration-500 ease-in-out'>
+      <p className='text-sm md:text-xl leading-7 md:leading-9 h-75 md:h-40 transition-all duration-500 ease-in-out'>
         {data[index].info}
       </p>
 
