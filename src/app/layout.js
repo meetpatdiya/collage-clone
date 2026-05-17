@@ -12,8 +12,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Collage Website",
+  title: "JG University",
   description: "This is collage website created by meet patadiya for assignment purpose",
+  icons: {
+    icon: "/logo2.png",
+  },
 };
 
 export default function RootLayout({ children }) {
